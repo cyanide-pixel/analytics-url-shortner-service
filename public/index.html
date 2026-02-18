@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Predictor - AI-Powered Stock Analysis</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📈 Stock Predictor</h1>
+      <p class="subtitle">AI-Powered Stock Analysis & Recommendations</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-view="analyze">Analyze Stock</button>
+      <button class="tab" data-view="recommendations">Top Picks</button>
+      <button class="tab" data-view="watchlist">Watchlist</button>
+      <button class="tab" data-view="history">History</button>
+    </nav>
+
+    <!-- Analyze View -->
+    <div id="analyze-view" class="view active">
+      <div class="search-section">
+        <h2>Analyze a Stock</h2>
+        <div class="search-box">
+          <input type="text" id="stock-search" placeholder="Search stocks (e.g., AAPL, TSLA, MSFT)..." />
+          <div id="search-results" class="search-results"></div>
+        </div>
+        
+        <div class="analyze-form">
+          <input type="text" id="stock-symbol" placeholder="Stock Symbol (e.g., AAPL)" />
+          <select id="analysis-period">
+            <option value="1mo">1 Month</option>
+            <option value="3mo" selected>3 Months</option>
+            <option value="6mo">6 Months</option>
+            <option value="1y">1 Year</option>
+          </select>
+          <button id="analyze-btn" class="btn-primary">Analyze</button>
+        </div>
+      </div>
+
+      <div id="loading" class="loading" style="display: none;">
+        <div class="spinner"></div>
+        <p>Analyzing stock data...</p>
+      </div>
+
+      <div id="analysis-result" class="analysis-result" style="display: none;">
+        <!-- Results will be inserted here -->
+      </div>
+    </div>
+
+    <!-- Recommendations View -->
+    <div id="recommendations-view" class="view">
+      <h2>🎯 Top Buy Recommendations</h2>
+      <p class="subtitle">High-confidence buy opportunities</p>
+      <div id="recommendations-list" class="recommendations-list">
+        <!-- Recommendations will be inserted here -->
+      </div>
+    </div>
+
+    <!-- Watchlist View -->
+    <div id="watchlist-view" class="view">
+      <h2>⭐ Watchlist</h2>
+      <div class="watchlist-add">
+        <input type="text" id="watchlist-symbol" placeholder="Stock Symbol" />
+        <button id="add-watchlist-btn" class="btn-primary">Add to Watchlist</button>
+      </div>
+      <div id="watchlist-items" class="watchlist-items">
+        <!-- Watchlist items will be inserted here -->
+      </div>
+    </div>
+
+    <!-- History View -->
+    <div id="history-view" class="view">
+      <h2>📊 Analysis History</h2>
+      <div id="history-list" class="history-list">
+        <!-- History will be inserted here -->
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>⚠️ Disclaimer: This tool is for educational purposes only. Not financial advice. Always do your own research before investing.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

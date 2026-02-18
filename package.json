@@ -1,0 +1,34 @@
+{
+  "name": "stock-predictor",
+  "version": "1.0.0",
+  "description": "AI-powered stock analysis and prediction platform",
+  "main": "stock-server.js",
+  "scripts": {
+    "start": "node stock-server.js",
+    "dev": "nodemon stock-server.js",
+    "analyze": "node scripts/analyze.js",
+    "train": "node scripts/train-model.js"
+  },
+  "keywords": ["stock", "prediction", "analysis", "machine-learning", "trading"],
+  "author": "Arpit Mishra",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "better-sqlite3": "^11.0.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "yahoo-finance2": "^2.11.0",
+    "technicalindicators": "^3.1.0",
+    "simple-statistics": "^7.8.3",
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=24.x"
+  }
+}
